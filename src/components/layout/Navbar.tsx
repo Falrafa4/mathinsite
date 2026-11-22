@@ -11,7 +11,9 @@ export default function Navbar() {
       <div className="mx-auto px-6 md:px-16 lg:px-48">
         <div className="flex items-center justify-between h-16">
           <div className="shrink-0">
-            <h4 className="font-serif">MathinSite</h4>
+            <h4 className="font-serif">
+              <a href="#">MathinSite</a>
+            </h4>
           </div>
           <div>
             <div className="flex items-baseline space-x-4">

@@ -7,7 +7,7 @@ export default function Roadmap() {
   return (
     <section id="materi" className="space-y-16">
       <div className="text-center max-w-2xl mx-auto">
-        <Asterisk className="w-5 h-5 mx-auto mb-3 text-gray-800" />
+        <Asterisk className="w-6 h-6 mx-auto mb-1 text-gray-800" />
         <h1 className="text-2xl md:text-3xl lg:text-4xl">Roadmap Materi</h1>
         <p className="mt-3 text-gray-600 text-sm">
           Baca materi dengan detail dan lengkap yang telah kami sediakan
@@ -18,7 +18,7 @@ export default function Roadmap() {
         {/* Card 1: Statistika Regresi */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-16 items-center">
           <div>
-            <Asterisk className="w-4 h-4 mb-2 text-gray-800" />
+            <Asterisk className="w-5 h-5 mb-1 text-gray-800" />
             <h3 className="text-xl md:text-2xl mb-4 font-serif">
               Statistika Regresi
             </h3>
@@ -56,7 +56,7 @@ export default function Roadmap() {
             />
           </div>
           <div className="order-1 md:order-2">
-            <Asterisk className="w-4 h-4 mb-2 text-gray-800" />
+            <Asterisk className="w-5 h-5 mb-1 text-gray-800" />
             <h3 className="text-xl md:text-2xl mb-4 font-serif">
               Transformasi Fungsi
             </h3>
@@ -88,7 +88,7 @@ export default function Roadmap() {
         {/* Card 3: Kaidah Pencacahan & Peluang Kejadian Majemuk */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-16 items-center">
           <div>
-            <Asterisk className="w-4 h-4 mb-2 text-gray-800" />
+            <Asterisk className="w-5 h-5 mb-1 text-gray-800" />
             <h3 className="text-xl md:text-2xl mb-4 font-serif">
               Kaidah Pencacahan &amp; Peluang Kejadian Majemuk
             </h3>
@@ -111,11 +111,11 @@ export default function Roadmap() {
               </li>
             </ul>
           </div>
-          <div className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 flex items-center justify-center">
+          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 flex items-center justify-center w-fit">
             <img
               src={peluangImg}
               alt="Kaidah Pencacahan & Peluang Kejadian Majemuk"
-              className="max-h-72 w-auto object-contain rounded-lg"
+              className="max-h-72 w-fit object-contain rounded-lg"
             />
           </div>
         </div>

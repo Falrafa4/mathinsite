@@ -55,14 +55,9 @@ export default function Footer() {
         </div>
       </div>
       <div className="pt-8 text-xs text-gray-500 max-w-5xl mx-auto">
-        <a
-          href="https://wordpress.com"
-          target="_blank"
-          rel="noreferrer"
-          className="underline hover:text-gray-700 transition-colors"
-        >
-          Buat situs web atau blog gratis di WordPress.com.
-        </a>
+        <span>
+          &copy; {new Date().getFullYear()} MathinSite. All rights reserved.
+        </span>
       </div>
     </footer>
   );

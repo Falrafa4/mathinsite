@@ -1,6 +1,7 @@
-import Link from "../ui/Link";
+import Anchor from "../ui/Anchor";
 import heroImg from "../../assets/images/hero.png";
 import { motion } from "motion/react";
+import { Link } from "react-router";
 
 const containerVariants = {
   hidden: { opacity: 0 },
@@ -34,7 +35,7 @@ const words = [
 export default function Hero() {
   return (
     <header className="px-6 md:px-16 lg:px-48 py-16 md:py-24 space-y-12 md:space-y-16">
-      <div className="sticky top-40 py-32 z-10 mx-auto max-w-3xl text-center">
+      <div className="sticky top-40 py-40 z-10 mx-auto max-w-3xl text-center">
         <motion.h1
           variants={containerVariants}
           initial="hidden"
@@ -54,9 +55,9 @@ export default function Hero() {
         <p className="mt-3 mb-6 text-gray-600">
           Situs Pembelajaran Materi Matematika kelas XII SMK Semester Ganjil
         </p>
-        <Link href="#materi" isButton={true}>
+        <Anchor href="#materi" isButton={true}>
           Pelajari Lebih Lanjut
-        </Link>
+        </Anchor>
       </div>
       <div className="sticky z-20 w-full flex justify-center">
         <img

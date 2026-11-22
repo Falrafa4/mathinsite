@@ -1,4 +1,4 @@
-import Link from "../ui/Link";
+import Anchor from "../ui/Anchor";
 
 export default function CtaProfile() {
   return (
@@ -8,9 +8,9 @@ export default function CtaProfile() {
           Ingin Tahu Profil Kami Lebih Jauh?
         </h2>
         <div>
-          <Link href="#profil" isButton={true}>
+          <Anchor href="https://naufalrafa.my.id" target="_blank" isButton={true}>
             Buka Profil
-          </Link>
+          </Anchor>
         </div>
       </div>
     </section>
