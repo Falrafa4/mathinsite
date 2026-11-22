@@ -6,6 +6,10 @@
 @import '@fontsource/cardo/700.css';
 @import '@fontsource/cardo/400-italic.css';
 
+body {
+    background-color: #f9f9f9;
+}
+
 p {
     font-family: 'Inter', sans-serif;
     font-size: 0.875rem;
