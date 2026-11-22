@@ -6,6 +6,10 @@
 @import '@fontsource/cardo/700.css';
 @import '@fontsource/cardo/400-italic.css';
 
+*, html {
+    scroll-behavior: smooth;
+}
+
 body {
     background-color: #f9f9f9;
 }
@@ -51,7 +55,7 @@ h6 {
 }
 
 section {
-    @apply py-24 px-48;
+    @apply py-20 md:py-24 px-6 md:px-16 lg:px-48;
 }
 
 section h1 {
