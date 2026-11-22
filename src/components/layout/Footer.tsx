@@ -22,7 +22,7 @@ export default function Footer() {
           </div>
         </div>
       </div>
-      <div className="">
+      <div className="text-gray-600">
         &copy; {new Date().getFullYear()} My Website. All rights reserved.
       </div>
     </div>
