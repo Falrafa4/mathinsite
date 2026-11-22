@@ -1,13 +1,13 @@
-import avatarImg from "../../assets/images/avatar.png";
+import avatarImg from "../../assets/images/me.jpeg";
 
 export default function Quote() {
   return (
-    <section className="bg-[#111111] text-white py-20 md:py-24 px-6 md:px-16 lg:px-48">
+    <section className="bg-[#111111] text-white py-20! md:py-40! px-6 md:px-16 lg:px-48">
       <div className="max-w-2xl mx-auto text-center">
-        <p className="font-serif italic text-lg md:text-2xl text-gray-100 leading-relaxed font-normal">
+        <h2 className="max-w-md mx-auto text-gray-100 leading-relaxed font-normal">
           “Hidup itu seperti matematika, selalu ada cara lain untuk menyelesaikan
           masalah.”
-        </p>
+        </h2>
         <div className="mt-8 flex flex-col items-center">
           <img
             src={avatarImg}

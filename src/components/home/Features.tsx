@@ -6,7 +6,7 @@ export default function Features() {
       <div className="text-center max-w-2xl mx-auto">
         <Asterisk className="w-5 h-5 mx-auto mb-3 text-gray-800" />
         <h1 className="text-2xl md:text-3xl lg:text-4xl">
-          MathianSite: Situs Matematika
+          MathinSite: Situs Matematika
           <br />
           Terpadu
         </h1>
@@ -42,8 +42,8 @@ export default function Features() {
             Akses ke Modul dan Latihan Soal
           </h4>
           <p className="text-gray-600 text-sm leading-relaxed">
-            Dapatkan modul-modul penjelasan serta latihan-latihan soal yang dapat
-            diunduh secara gratis pula.
+            Dapatkan modul-modul penjelasan serta latihan-latihan soal yang
+            dapat diunduh secara gratis pula.
           </p>
         </div>
       </div>

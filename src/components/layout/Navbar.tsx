@@ -4,11 +4,14 @@ export default function Navbar() {
       <div className="mx-auto px-6 md:px-16 lg:px-48">
         <div className="flex items-center justify-between h-16">
           <div className="shrink-0">
-            <h4 className="font-serif">MathianSite</h4>
+            <h4 className="font-serif">MathinSite</h4>
           </div>
           <div>
             <div className="flex items-baseline space-x-4">
-              <a href="#tentang" className="text-gray-700 hover:text-black text-sm font-medium">
+              <a
+                href="#tentang"
+                className="text-gray-700 hover:text-black text-sm font-medium"
+              >
                 Tentang
               </a>
             </div>

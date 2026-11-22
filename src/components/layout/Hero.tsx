@@ -8,7 +8,7 @@ export default function Hero() {
         <h1 className="text-3xl md:text-4xl lg:text-5xl leading-tight">
           Belajar Matematika Tanpa Mati-matian.
           <br />
-          Di MathianSite aja!
+          Di MathinSite aja!
         </h1>
         <p className="mt-3 mb-6 text-gray-600">
           Situs Pembelajaran Materi Matematika kelas XII SMK Semester Ganjil
