@@ -1,4 +1,5 @@
 import { motion } from "motion/react";
+import Anchor from "../ui/Anchor";
 
 export default function Navbar() {
   return (
@@ -17,12 +18,7 @@ export default function Navbar() {
           </div>
           <div>
             <div className="flex items-baseline space-x-4">
-              <a
-                href="#tentang"
-                className="text-gray-700 hover:text-black text-sm font-medium"
-              >
-                Tentang
-              </a>
+              <Anchor href="#tentang">Tentang</Anchor>
             </div>
           </div>
         </div>

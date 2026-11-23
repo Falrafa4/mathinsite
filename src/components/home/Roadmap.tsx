@@ -51,7 +51,9 @@ export default function Roadmap() {
     <section id="materi" className="space-y-16">
       <div className="text-center max-w-2xl mx-auto">
         <Asterisk className="w-6 h-6 mx-auto mb-1 text-gray-800" />
-        <h1 className="text-2xl md:text-3xl lg:text-4xl">Roadmap Materi</h1>
+        <h1 className="text-2xl md:text-3xl lg:text-4xl">
+          Roadmap Materi XII SMK Semester Ganjil
+        </h1>
         <p className="mt-3 text-gray-600 text-sm">
           Baca materi dengan detail dan lengkap yang telah kami sediakan
         </p>

@@ -1,4 +1,5 @@
 import { Link } from "react-router";
+import Anchor from "../ui/Anchor";
 
 export default function Articles() {
   return (
@@ -14,18 +15,18 @@ export default function Articles() {
         <div className="border-t border-b border-gray-200 py-6 mt-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <div>
             <Link
-              to="#"
+              to="/materi/statistika-regresi"
               className="text-gray-900 font-medium text-base hover:text-black hover:underline"
             >
-              Halo Dunia!
+              Statistika Regresi
             </Link>
           </div>
           <div className="text-xs text-gray-500 sm:text-right space-y-0.5">
             <p>
-              Nov 22, 2024 — by{" "}
-              <a href="#" className="text-gray-700 hover:underline">
+              Nov 23, 2024 — by{" "}
+              <Anchor href="https://naufalrafa.my.id" target="_blank">
                 Muhammad Naufal Rafa Al As&apos;ad
-              </a>
+              </Anchor>
             </p>
             <p>
               in{" "}
