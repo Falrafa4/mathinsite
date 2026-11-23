@@ -1,7 +1,6 @@
 import Anchor from "../ui/Anchor";
 import heroImg from "../../assets/images/hero.png";
 import { motion } from "motion/react";
-import { Link } from "react-router";
 
 const containerVariants = {
   hidden: { opacity: 0 },
@@ -18,7 +17,7 @@ const wordVariants = {
   visible: {
     opacity: 1,
     y: 0,
-    transition: { duration: 0.4, ease: "easeOut" },
+    transition: { duration: 0.4, ease: "easeOut" as const },
   },
 };
 

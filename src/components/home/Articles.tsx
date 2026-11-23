@@ -14,7 +14,7 @@ export default function Articles() {
         <div className="border-t border-b border-gray-200 py-6 mt-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <div>
             <Link
-              href="#"
+              to="#"
               className="text-gray-900 font-medium text-base hover:text-black hover:underline"
             >
               Halo Dunia!

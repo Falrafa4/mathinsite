@@ -1,56 +1,42 @@
+import Anchor from "../ui/Anchor";
+
 export default function Footer() {
   return (
     <footer
       id="tentang"
       className="px-6 md:px-16 lg:px-48 py-16 space-y-12 text-sm border-t border-gray-200 bg-[#f9f9f9]"
     >
-      <div className="grid grid-cols-1 md:grid-cols-4 gap-8 max-w-5xl mx-auto">
+      <div className="flex justify-between gap-8 max-w-5xl mx-auto">
         <div>
-          <p className="font-semibold text-gray-900 mb-2">MathinSite</p>
+          <h3 className="mb-2">MathinSite</h3>
           <p className="text-gray-500 text-xs leading-relaxed max-w-xs">
             Situs pembelajaran matematika SMK kelas XII semester ganjil
           </p>
         </div>
-        <div>
-          <p className="font-medium text-gray-900 mb-3">Tentang</p>
-          <div className="flex flex-col gap-2 text-xs text-gray-600">
-            <a href="#" className="hover:text-black transition-colors">
-              Tim
-            </a>
-            <a href="#" className="hover:text-black transition-colors">
-              Sejarah
-            </a>
-            <a href="#" className="hover:text-black transition-colors">
-              Karier
-            </a>
+        <div className="social-links flex gap-32">
+          <div>
+            <p className="font-medium text-gray-900 mb-3">Tentang</p>
+            <div className="flex flex-col gap-2 text-xs text-gray-600">
+              <Anchor href="https://naufalrafa.my.id" target="_blank">
+                Profil Pembuat
+              </Anchor>
+              <Anchor href="/tentang">Tentang Situs</Anchor>
+              <Anchor href="/kontak">Kontak</Anchor>
+            </div>
           </div>
-        </div>
-        <div>
-          <p className="font-medium text-gray-900 mb-3">Privasi</p>
-          <div className="flex flex-col gap-2 text-xs text-gray-600">
-            <a href="#" className="hover:text-black transition-colors">
-              Kebijakan Privasi
-            </a>
-            <a href="#" className="hover:text-black transition-colors">
-              Syarat dan Ketentuan
-            </a>
-            <a href="#" className="hover:text-black transition-colors">
-              Hubungi Kami
-            </a>
-          </div>
-        </div>
-        <div>
-          <p className="font-medium text-gray-900 mb-3">Sosial</p>
-          <div className="flex flex-col gap-2 text-xs text-gray-600">
-            <a href="#" className="hover:text-black transition-colors">
-              Facebook
-            </a>
-            <a href="#" className="hover:text-black transition-colors">
-              Instagram
-            </a>
-            <a href="#" className="hover:text-black transition-colors">
-              Twitter/X
-            </a>
+          <div>
+            <p className="font-medium text-gray-900 mb-3">Sumber</p>
+            <div className="flex flex-col gap-2 text-xs text-gray-600">
+              <Anchor href="https://mathsisfun.com" target="_blank">
+                Math is Fun
+              </Anchor>
+              <Anchor href="https://khanacademy.org" target="_blank">
+                Khan Academy
+              </Anchor>
+              <Anchor href="https://wikipedia.org" target="_blank">
+                Wikipedia
+              </Anchor>
+            </div>
           </div>
         </div>
       </div>

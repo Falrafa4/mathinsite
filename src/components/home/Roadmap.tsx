@@ -2,6 +2,49 @@ import { Asterisk, Check } from "lucide-react";
 import regressionImg from "../../assets/images/regression-linear.png";
 import transformasiImg from "../../assets/images/transformasi.png";
 import peluangImg from "../../assets/images/peluang.jpg";
+import CardRoadmap from "./CardRoadmap";
+
+const roadmapData = [
+  {
+    title: "Statistika Regresi",
+    materials: [
+      "Konsep dasar statistika regresi",
+      "Rumus perhitungan regresi",
+      "Penerapan pada machine learning",
+    ],
+    imageSrc: regressionImg,
+    imageAlt: "Statistika Regresi",
+    isImageLeft: false,
+    link: "/materi/statistika-regresi",
+  },
+  {
+    title: "Transformasi Fungsi",
+    materials: [
+      "Translasi (Perpindahan)",
+      "Refleksi (Pencerminan)",
+      "Rotasi (Perputaran)",
+      "Dilatasi (Pelebaran/penyempitan)",
+      "Penerapan dalam kehidupan sehari-hari",
+    ],
+    imageSrc: transformasiImg,
+    imageAlt: "Transformasi Fungsi",
+    isImageLeft: true,
+    link: "/materi/transformasi-fungsi",
+  },
+  {
+    title: "Kaidah Pencacahan & Peluang Kejadian Majemuk",
+    materials: [
+      "Konsep kaidah pencacahan dan perkalian",
+      "Metode dan rumus kaidah pencacahan dan perkalian",
+      "Peluang dasar",
+      "Peluang kejadian majemuk",
+    ],
+    imageSrc: peluangImg,
+    imageAlt: "Kaidah Pencacahan & Peluang Kejadian Majemuk",
+    isImageLeft: false,
+    link: "/materi/kaidah-pencacahan-dan-peluang-kejadian-majemuk",
+  },
+];
 
 export default function Roadmap() {
   return (
@@ -16,38 +59,20 @@ export default function Roadmap() {
 
       <div className="space-y-16 md:space-y-24 max-w-5xl mx-auto">
         {/* Card 1: Statistika Regresi */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-16 items-center">
-          <div>
-            <Asterisk className="w-5 h-5 mb-1 text-gray-800" />
-            <h3 className="text-xl md:text-2xl mb-4 font-serif">
-              Statistika Regresi
-            </h3>
-            <ul className="space-y-2 text-sm text-gray-700">
-              <li className="flex items-start gap-2">
-                <Check className="w-4 h-4 text-gray-700 shrink-0 mt-0.5" />
-                <span>Konsep dasar statistika regresi</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <Check className="w-4 h-4 text-gray-700 shrink-0 mt-0.5" />
-                <span>Rumus perhitungan regresi</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <Check className="w-4 h-4 text-gray-700 shrink-0 mt-0.5" />
-                <span>Penerapan pada machine learning</span>
-              </li>
-            </ul>
-          </div>
-          <div className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 flex items-center justify-center">
-            <img
-              src={regressionImg}
-              alt="Statistika Regresi"
-              className="max-h-72 w-auto object-contain"
-            />
-          </div>
-        </div>
+        {roadmapData.map((card, index) => (
+          <CardRoadmap
+            key={index}
+            title={card.title}
+            materials={card.materials}
+            imageSrc={card.imageSrc}
+            imageAlt={card.imageAlt}
+            isImageLeft={card.isImageLeft}
+            link={card.link}
+          />
+        ))}
 
         {/* Card 2: Transformasi Fungsi (Alternating: image left, text right) */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-16 items-center">
+        {/* <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-16 items-center">
           <div className="order-2 md:order-1 bg-white rounded-2xl p-6 shadow-sm border border-gray-100 flex items-center justify-center">
             <img
               src={transformasiImg}
@@ -83,10 +108,10 @@ export default function Roadmap() {
               </li>
             </ul>
           </div>
-        </div>
+        </div> */}
 
         {/* Card 3: Kaidah Pencacahan & Peluang Kejadian Majemuk */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-16 items-center">
+        {/* <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-16 items-center">
           <div>
             <Asterisk className="w-5 h-5 mb-1 text-gray-800" />
             <h3 className="text-xl md:text-2xl mb-4 font-serif">
@@ -118,7 +143,7 @@ export default function Roadmap() {
               className="max-h-72 w-fit object-contain rounded-lg"
             />
           </div>
-        </div>
+        </div> */}
       </div>
     </section>
   );

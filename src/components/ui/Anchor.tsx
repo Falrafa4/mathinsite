@@ -2,6 +2,7 @@ import { Link } from "react-router";
 import React from "react";
 
 interface AnchorProps {
+  classname?: string;
   href: string;
   children: React.ReactNode;
   isButton?: boolean;
@@ -13,8 +14,9 @@ export default function Anchor({
   children,
   isButton = false,
   target,
+  classname = '',
 }: AnchorProps) {
-  const classname = isButton
+  const classnameDefault = isButton
     ? "bg-black hover:bg-black/80 text-white text-xs py-2 px-4 rounded"
     : "text-gray-700 hover:text-black text-sm font-medium";
 
@@ -26,7 +28,7 @@ export default function Anchor({
     return (
       <a
         href={href}
-        className={classname}
+        className={`transition ${classnameDefault} ${classname}`}
         target={target}
         rel={isNewTab ? "noopener noreferrer" : undefined}
       >
@@ -37,14 +39,14 @@ export default function Anchor({
 
   if (isAnchor) {
     return (
-      <a href={href} className={classname}>
+      <a href={href} className={`transition ${classnameDefault} ${classname}`}>
         {children}
       </a>
     );
   }
 
   return (
-    <Link to={href} target={target} className={classname}>
+    <Link to={href} target={target} className={`transition ${classnameDefault} ${classname}`}>
       {children}
     </Link>
   );
