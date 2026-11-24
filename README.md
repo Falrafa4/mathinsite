@@ -29,7 +29,9 @@ Buka alamat yang ditampilkan Vite di terminal. Alamat default-nya adalah `http:/
 | `npm run build` | Memeriksa tipe TypeScript dan menghasilkan build produksi di `dist/`. |
 | `npm run preview` | Meninjau hasil build secara lokal. Jalankan setelah `npm run build`. |
 
-MathinSite menggunakan React dan TypeScript, dengan Vite untuk pengembangan dan build, React Router untuk navigasi, Tailwind CSS untuk tampilan, dan Motion untuk animasi. Animasi mengikuti preferensi **Reduce Motion** perangkat. Untuk membuka rute materi secara langsung saat dihosting di Vercel, [`vercel.json`](vercel.json) mengarahkan permintaan ke `index.html` agar React Router bisa menampilkan halaman yang sesuai.
+MathinSite menggunakan React dan TypeScript, dengan Vite untuk pengembangan dan build, React Router untuk navigasi, Tailwind CSS untuk tampilan, dan Motion untuk animasi. Animasi mengikuti preferensi **Reduce Motion** perangkat. Build membuat HTML per rute, sitemap, dan `robots.txt` di `dist/`. [`vercel.json`](vercel.json) melayani HTML yang sesuai untuk setiap rute dan mengembalikan status 404 untuk alamat yang tidak dikenal.
+
+Lihat [panduan SEO dan Google Search Console](docs/seo.md) untuk memeriksa hasil deploy, mengirim sitemap, dan memantau kueri pencarian.
 
 ## Menambahkan isi materi
 

@@ -13,7 +13,7 @@ export default function Hero() {
           className="max-w-xl mx-auto text-3xl md:text-4xl lg:text-5xl leading-tight"
         />
         <p className="mt-3 mb-6 text-gray-600">
-          Situs Pembelajaran Materi Matematika kelas XII SMK Semester Ganjil
+          Belajar matematika kelas 12 SMK semester ganjil melalui tiga topik: Statistika Regresi, Transformasi Fungsi, serta Kaidah Pencacahan dan Peluang Kejadian Majemuk.
         </p>
         <Anchor href="#materi" isButton={true}>
           Pelajari Lebih Lanjut

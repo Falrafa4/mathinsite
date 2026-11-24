@@ -8,13 +8,7 @@ export default function NotFoundPage() {
   const { pathname } = useLocation();
 
   useLayoutEffect(() => {
-    const previousTitle = document.title;
-    document.title = "404 – Halaman tidak ditemukan | MathinSite";
     window.scrollTo({ top: 0, behavior: "instant" });
-
-    return () => {
-      document.title = previousTitle;
-    };
   }, [pathname]);
 
   return (

@@ -4,6 +4,8 @@ import type { Material } from "./types";
 export const statistikaRegresi: Material = {
   slug: "statistika-regresi",
   title: "Statistika Regresi",
+  status: "draft",
+  description: "Jelajahi kerangka materi Statistika Regresi untuk kelas 12 SMK, dari konsep dasar dan rumus regresi hingga penerapan pada machine learning.",
   image: { src: image, width: 600, height: 480 },
   publication: {
     date: "2024-11-23",
