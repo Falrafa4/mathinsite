@@ -1,51 +1,7 @@
 import { Asterisk } from "lucide-react";
-import regressionImg from "../../assets/images/regression-linear.png";
-import transformasiImg from "../../assets/images/transformasi.png";
-import peluangImg from "../../assets/images/peluang.jpg";
+import { materials, materialPath } from "../../content/materials";
 import CardRoadmap from "./CardRoadmap";
 import AnimatedHeading from "../ui/AnimatedHeading";
-
-const roadmapData = [
-  {
-    title: "Statistika Regresi",
-    materials: [
-      "Konsep dasar statistika regresi",
-      "Rumus perhitungan regresi",
-      "Penerapan pada machine learning",
-    ],
-    imageSrc: regressionImg,
-    imageAlt: "Statistika Regresi",
-    isImageLeft: false,
-    link: "/materi/statistika-regresi",
-  },
-  {
-    title: "Transformasi Fungsi",
-    materials: [
-      "Translasi (Perpindahan)",
-      "Refleksi (Pencerminan)",
-      "Rotasi (Perputaran)",
-      "Dilatasi (Pelebaran/penyempitan)",
-      "Penerapan dalam kehidupan sehari-hari",
-    ],
-    imageSrc: transformasiImg,
-    imageAlt: "Transformasi Fungsi",
-    isImageLeft: true,
-    link: "/materi/transformasi-fungsi",
-  },
-  {
-    title: "Kaidah Pencacahan & Peluang Kejadian Majemuk",
-    materials: [
-      "Konsep kaidah pencacahan dan perkalian",
-      "Metode dan rumus kaidah pencacahan dan perkalian",
-      "Peluang dasar",
-      "Peluang kejadian majemuk",
-    ],
-    imageSrc: peluangImg,
-    imageAlt: "Kaidah Pencacahan & Peluang Kejadian Majemuk",
-    isImageLeft: false,
-    link: "/materi/kaidah-pencacahan-dan-peluang-kejadian-majemuk",
-  },
-];
 
 export default function Roadmap() {
   return (
@@ -61,15 +17,15 @@ export default function Roadmap() {
       </div>
 
       <div className="space-y-16 md:space-y-24 max-w-5xl mx-auto">
-        {roadmapData.map((card, index) => (
+        {materials.map((material, index) => (
           <CardRoadmap
-            key={index}
-            title={card.title}
-            materials={card.materials}
-            imageSrc={card.imageSrc}
-            imageAlt={card.imageAlt}
-            isImageLeft={card.isImageLeft}
-            link={card.link}
+            key={material.slug}
+            title={material.title}
+            materials={material.sections.map(({ title }) => title)}
+            imageSrc={material.image.src}
+            imageAlt={material.title}
+            isImageLeft={index % 2 === 1}
+            link={materialPath(material.slug)}
           />
         ))}
       </div>

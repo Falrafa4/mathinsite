@@ -19,6 +19,11 @@ export default function Reveal({
 }) {
   const reduceMotion = useReducedMotion();
   const Element = motion[as];
+  const timing = {
+    duration: reduceMotion ? 0 : fadeOnly ? 0.6 : 0.46,
+    delay: reduceMotion ? 0 : delay,
+  };
+
   return (
     <Element
       initial={reduceMotion ? false : inherit ? undefined : "hidden"}
@@ -31,9 +36,8 @@ export default function Reveal({
           opacity: 1,
           y: 0,
           transition: {
-            duration: reduceMotion ? 0 : 0.46,
-            delay: reduceMotion ? 0 : delay,
-            ease: revealEase,
+            default: { ...timing, ease: revealEase },
+            opacity: { ...timing, ease: [0.3, 0, 0.4, 1] },
           },
         },
       }}

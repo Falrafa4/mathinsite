@@ -2,6 +2,7 @@ import { Link } from "react-router";
 import Anchor from "../ui/Anchor";
 import AnimatedHeading from "../ui/AnimatedHeading";
 import Reveal from "../ui/Reveal";
+import { materials, materialPath } from "../../content/materials";
 
 export default function Articles() {
   return (
@@ -14,30 +15,30 @@ export default function Articles() {
           className="text-left text-gray-900"
         />
 
-        <Reveal className="reveal-on-focus border-t border-b border-gray-200 py-6 mt-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-          <div>
-            <Link
-              to="/materi/statistika-regresi"
-              className="text-gray-900 font-medium text-base hover:text-black hover:underline"
+        <div className="mt-8 divide-y divide-gray-200 border-y border-gray-200">
+          {materials.map(({ slug, title, publication }) => (
+            <Reveal
+              key={slug}
+              className="reveal-on-focus flex flex-col gap-3 py-6 sm:flex-row sm:items-center sm:justify-between"
             >
-              Statistika Regresi
-            </Link>
-          </div>
-          <div className="text-xs text-gray-500 sm:text-right space-y-0.5">
-            <p>
-              Nov 23, 2024 — by{" "}
-              <Anchor href="https://naufalrafa.my.id" target="_blank">
-                Muhammad Naufal Rafa Al As&apos;ad
-              </Anchor>
-            </p>
-            <p>
-              in{" "}
-              <a href="#" className="hover:underline">
-                Tidak Dikategorikan
-              </a>
-            </p>
-          </div>
-        </Reveal>
+              <Link
+                to={materialPath(slug)}
+                className="font-medium text-gray-900 hover:text-black hover:underline"
+              >
+                {title}
+              </Link>
+              {publication && (
+                <p className="text-gray-500 sm:text-right">
+                  <time dateTime={publication.date}>{publication.label}</time>
+                  {" — "}
+                  <Anchor href={publication.authorUrl} target="_blank">
+                    {publication.author}
+                  </Anchor>
+                </p>
+              )}
+            </Reveal>
+          ))}
+        </div>
       </div>
     </section>
   );
