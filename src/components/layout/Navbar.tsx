@@ -1,12 +1,14 @@
-import { motion } from "motion/react";
+import { motion, useReducedMotion } from "motion/react";
 import Anchor from "../ui/Anchor";
 
 export default function Navbar() {
+  const reduceMotion = useReducedMotion();
+
   return (
     <motion.nav
-      initial={{ y: -100 }}
+      initial={reduceMotion ? false : { y: -100 }}
       animate={{ y: 0 }}
-      transition={{ duration: 1, delay: 0.5 }}
+      transition={reduceMotion ? { duration: 0 } : { duration: 1, delay: 0.5 }}
       className="sticky top-0 z-50 bg-[#f9f9f9]/90 backdrop-blur-xs border-b border-gray-200"
     >
       <div className="mx-auto px-6 md:px-16 lg:px-48">
