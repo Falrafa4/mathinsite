@@ -38,12 +38,12 @@ export default function CardRoadmap({
       </div>
       <Reveal
         fadeOnly
-        className={`order-1 ${isImageLeft ? "md:order-1" : "md:order-2"} bg-white rounded-2xl p-6 shadow-sm border border-gray-100 flex items-center justify-center`}
+        className={`order-1 ${isImageLeft ? "md:order-1" : "md:order-2"} overflow-hidden bg-white rounded-2xl shadow-sm border border-gray-100`}
       >
         <img
           src={imageSrc}
           alt={imageAlt}
-          className="max-h-72 w-auto object-contain"
+          className="h-auto w-full"
         />
       </Reveal>
     </div>
