@@ -6,7 +6,7 @@ import { materials, materialPath } from "../../content/materials";
 
 export default function Articles() {
   return (
-    <section className="py-16 md:py-20 px-6 md:px-16 lg:px-48">
+    <section className="py-16 md:py-20 page-x">
       <div className="max-w-5xl mx-auto">
         <p className="article-intro mb-4 text-left">Read, Analyze, Calculate.</p>
         <AnimatedHeading

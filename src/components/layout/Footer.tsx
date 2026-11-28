@@ -1,10 +1,11 @@
+import { materials, materialPath } from "../../content/materials";
 import Anchor from "../ui/Anchor";
 
 export default function Footer() {
   return (
     <footer
       id="tentang"
-      className="relative z-30 px-6 md:px-16 lg:px-48 py-16 space-y-12 text-sm border-t border-gray-200 bg-[#f9f9f9]"
+      className="relative z-30 page-x py-16 space-y-12 text-sm border-t border-gray-200 bg-surface"
     >
       <div className="mx-auto flex max-w-5xl flex-col justify-between gap-8 sm:flex-row">
         <div>
@@ -24,17 +25,13 @@ export default function Footer() {
             </div>
           </div>
           <div>
-            <p className="font-medium text-gray-900 mb-3">Sumber</p>
+            <p className="font-medium text-gray-900 mb-3">Materi</p>
             <div className="flex flex-col gap-2 text-xs text-gray-600">
-              <Anchor href="https://mathsisfun.com" target="_blank">
-                Math is Fun
-              </Anchor>
-              <Anchor href="https://khanacademy.org" target="_blank">
-                Khan Academy
-              </Anchor>
-              <Anchor href="https://wikipedia.org" target="_blank">
-                Wikipedia
-              </Anchor>
+              {materials.map(({ slug, title }) => (
+                <Anchor key={slug} href={materialPath(slug)}>
+                  {title}
+                </Anchor>
+              ))}
             </div>
           </div>
         </div>

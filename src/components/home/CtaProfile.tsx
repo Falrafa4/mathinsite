@@ -3,7 +3,7 @@ import AnimatedHeading from "../ui/AnimatedHeading";
 
 export default function CtaProfile() {
   return (
-    <section className="py-12 md:py-16 px-6 md:px-16 lg:px-48">
+    <section className="py-12 md:py-16 page-x">
       <div className="bg-white rounded-2xl shadow-sm border border-gray-100 py-14 px-8 text-center max-w-4xl mx-auto">
         <AnimatedHeading
           as="h2"

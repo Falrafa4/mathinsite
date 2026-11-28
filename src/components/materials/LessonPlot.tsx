@@ -5,7 +5,12 @@ type Point = readonly [number, number];
 
 const plotStart = 44;
 const plotEnd = 332;
-const colors = { original: "#334155", result: "#1d4ed8", marker: "#9a3412", guide: "#b45309" };
+const colors = {
+  original: "var(--color-plot-original)",
+  result: "var(--color-plot-result)",
+  marker: "var(--color-plot-marker)",
+  guide: "var(--color-plot-guide)",
+};
 const linePatterns = { original: "5 4", result: undefined, guide: "2 4" };
 
 export default function LessonPlot({ title, description, xLabel, yLabel, xTicks, yTicks, lines, dots = [] }: {
@@ -34,15 +39,15 @@ export default function LessonPlot({ title, description, xLabel, yLabel, xTicks,
     <svg viewBox="0 0 360 370" role="img" aria-labelledby={id + "-title " + id + "-desc"} className="mx-auto block w-full max-w-sm rounded-xl bg-white">
       <title id={id + "-title"}>{title}</title>
       <desc id={id + "-desc"}>{description}</desc>
-      <g stroke="#cbd5e1" strokeWidth="1">
+      <g stroke="var(--color-plot-grid)" strokeWidth="1">
         {xTicks.map((tick) => <line key={tick} x1={x(tick)} y1={plotStart} x2={x(tick)} y2={plotEnd} />)}
         {yTicks.map((tick) => <line key={tick} x1={plotStart} y1={y(tick)} x2={plotEnd} y2={y(tick)} />)}
       </g>
-      <g stroke="#475569" strokeWidth="1.5">
+      <g stroke="var(--color-plot-axis)" strokeWidth="1.5">
         <line x1={plotStart} y1={axisY} x2={plotEnd} y2={axisY} />
         <line x1={axisX} y1={plotStart} x2={axisX} y2={plotEnd} />
       </g>
-      <g fill="#334155" fontSize="12" textAnchor="middle">
+      <g fill="var(--color-plot-original)" fontSize="12" textAnchor="middle">
         {xTicks.map((tick) => <text key={tick} x={x(tick)} y={plotEnd + 17}>{tick}</text>)}
         {yTicks.map((tick) => <text key={tick} x={plotStart - 10} y={y(tick) + 4} textAnchor="end">{tick}</text>)}
         <text x="188" y="365">{xLabel}</text>

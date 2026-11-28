@@ -7,7 +7,7 @@ export default function Quote() {
   const reduceMotion = useReducedMotion();
 
   return (
-    <section className="bg-[#111111] text-white py-20! md:py-40! px-6 md:px-16 lg:px-48">
+    <section className="bg-surface-dark text-white py-20! md:py-40! page-x">
       <motion.div
         className="max-w-2xl mx-auto text-center"
         initial={reduceMotion ? false : "hidden"}

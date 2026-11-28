@@ -5,7 +5,7 @@ import heroImg from "../../assets/images/hero.png";
 export default function Hero() {
   return (
     <>
-      <header className="sticky top-16 z-10 flex min-h-[calc(100svh-4rem)] items-center justify-center px-6 py-8 md:px-16 lg:px-48">
+      <header className="sticky top-16 z-10 flex min-h-[calc(100svh-4rem)] items-center justify-center page-x py-8">
         <div className="mx-auto max-w-3xl text-center">
           <AnimatedHeading
             as="h1"
@@ -21,7 +21,7 @@ export default function Hero() {
           </Anchor>
         </div>
       </header>
-      <div className="sticky top-24 z-20 flex w-full justify-center px-6 pb-16 md:px-16 md:pb-24 lg:px-48 bg-[#f9f9f9]">
+      <div className="sticky top-24 z-20 flex w-full justify-center page-x pb-16 md:pb-24 bg-surface">
         <img
           src={heroImg}
           width={1570}
