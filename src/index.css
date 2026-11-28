@@ -74,3 +74,14 @@ h6 {
 section {
     @apply py-20 md:py-24 px-6 md:px-16 lg:px-48;
 }
+
+.material-hook {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #374151;
+}
+
+.material-body p,
+.material-body li {
+    line-height: 1.75;
+}

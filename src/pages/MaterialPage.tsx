@@ -6,6 +6,7 @@ import AnimatedHeading from "../components/ui/AnimatedHeading";
 import Reveal from "../components/ui/Reveal";
 import { materials } from "../content/materials";
 import NotFoundPage from "./NotFoundPage";
+import ArticleContents from "../components/materials/ArticleContents";
 
 export default function MaterialPage() {
   const { slug } = useParams();
@@ -28,13 +29,14 @@ export default function MaterialPage() {
 
   return (
     <PageLayout>
-      <div className="mx-auto max-w-3xl px-6 py-12 sm:px-8 md:py-16">
+      <div className="mx-auto max-w-6xl px-6 py-12 sm:px-8 md:py-16">
         <Anchor href="/#materi" classname="inline-block underline underline-offset-4">
           Kembali ke Roadmap
         </Anchor>
-        <article key={material.slug} className="mt-8">
-          <header>
+        <article key={material.slug} className="mx-auto mt-8 max-w-3xl lg:grid lg:max-w-none lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-x-10">
+          <header className="min-w-0 lg:col-start-2">
             <AnimatedHeading as="h1" lines={[material.title]} trigger="mount" />
+            {material.hook && <p className="material-hook mt-4">{material.hook}</p>}
             <Reveal fadeOnly className="mx-auto mt-8 max-w-lg overflow-hidden rounded-2xl border border-gray-200 bg-white">
               <img
                 src={material.image.src}
@@ -46,24 +48,13 @@ export default function MaterialPage() {
             </Reveal>
           </header>
 
-          <nav aria-labelledby="daftar-isi" className="mt-10 border-y border-gray-200 py-6">
-            <h2 id="daftar-isi">Daftar Isi</h2>
-            <ol className="mt-3 list-decimal space-y-2 pl-5 text-sm text-gray-700">
-              {material.sections.map(({ id, title }) => (
-                <li key={id}>
-                  <Anchor href={`#${id}`} classname="underline underline-offset-4">
-                    {title}
-                  </Anchor>
-                </li>
-              ))}
-            </ol>
-          </nav>
+          <ArticleContents key={material.slug} material={material} />
 
           {material.sections.some(({ body }) => body === undefined) && (
-            <p className="mt-8 text-gray-600">Isi materi sedang disiapkan.</p>
+            <p className="mt-8 text-gray-600 lg:col-start-2">Isi materi sedang disiapkan.</p>
           )}
 
-          <div className="mt-8 divide-y divide-gray-200">
+          <div className="mt-8 min-w-0 divide-y divide-gray-200 lg:col-start-2">
             {material.sections.map(({ id, title, body }) => (
               <section
                 key={id}
@@ -76,7 +67,7 @@ export default function MaterialPage() {
                   <h2 id={`${id}-judul`}>{title}</h2>
                 </Reveal>
                 {body !== undefined && (
-                  <div className="mt-4 space-y-4 leading-relaxed text-gray-700">{body}</div>
+                  <div className="material-body mt-4 space-y-4 text-gray-700">{body}</div>
                 )}
               </section>
             ))}

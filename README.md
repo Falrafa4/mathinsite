@@ -4,7 +4,7 @@ Mathree adalah situs pembelajaran matematika untuk siswa kelas XII SMK semester 
 
 ## Materi pembelajaran
 
-Pilih materi melalui Roadmap di beranda atau dropdown **Materi** di navbar. Setiap halaman materi memiliki daftar isi yang bisa diklik untuk menuju submateri. Ketiga halaman beserta kerangka submaterinya sudah tersedia. Penjelasan lengkap dan latihan soal masih disiapkan.
+Pilih materi melalui Roadmap di beranda atau dropdown **Materi** di navbar. Ketiga artikel sudah berisi penjelasan, rumus, contoh soal dengan pembahasan, visualisasi interaktif, dan contoh penerapan sehari-hari. Gunakan daftar isi untuk langsung menuju submateri.
 
 | Materi | Cakupan | Rute |
 | --- | --- | --- |

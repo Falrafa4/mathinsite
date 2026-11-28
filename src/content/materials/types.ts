@@ -11,6 +11,7 @@ export interface Material {
   title: string;
   status: "draft" | "published";
   description: string;
+  hook?: string;
   image: { src: string; width: number; height: number };
   sections: readonly MaterialSection[];
   publication?: { date: string; label: string; author: string; authorUrl: string };
