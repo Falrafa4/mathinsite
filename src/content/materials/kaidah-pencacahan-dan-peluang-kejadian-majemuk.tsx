@@ -3,7 +3,7 @@ import image from "../../assets/images/peluang.jpg";
 import dice from "../../assets/images/materials/double-six-dice.jpg";
 import { Formula, LessonFigure, LessonSource, WorkedExample } from "../../components/materials/LessonElements";
 import ProbabilityDemo from "../../components/materials/ProbabilityDemo";
-import type { Material } from "./types";
+import { defaultPublication, type Material } from "./types";
 
 export const pencacahanDanPeluang: Material = {
   slug: "kaidah-pencacahan-dan-peluang-kejadian-majemuk",
@@ -12,6 +12,7 @@ export const pencacahanDanPeluang: Material = {
   description: "Pelajari aturan pencacahan, permutasi, kombinasi, serta peluang gabungan, irisan, dan bersyarat melalui contoh lengkap dan kisi dua dadu interaktif.",
   hook: "Kalau dua dadu dilempar, apakah lebih mudah mendapat jumlah minimal 9 atau mendapat angka genap pada dadu pertama? Hitung kemungkinan yang memenuhi aturan untuk membandingkannya.",
   image: { src: image, width: 6303, height: 4109 },
+  publication: defaultPublication,
   sections: [
     {
       id: "konsep-kaidah-pencacahan-dan-perkalian",

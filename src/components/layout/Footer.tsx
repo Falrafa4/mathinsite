@@ -21,7 +21,6 @@ export default function Footer() {
                 Profil Pembuat
               </Anchor>
               <Anchor href="/tentang">Tentang Situs</Anchor>
-              <Anchor href="/kontak">Kontak</Anchor>
             </div>
           </div>
           <div>

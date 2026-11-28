@@ -3,7 +3,7 @@ import image from "../../assets/images/transformasi.png";
 import rotation from "../../assets/images/materials/geometric-rotation.svg";
 import { Formula, LessonFigure, LessonSource, WorkedExample } from "../../components/materials/LessonElements";
 import TransformationDemo from "../../components/materials/TransformationDemo";
-import type { Material } from "./types";
+import { defaultPublication, type Material } from "./types";
 
 export const transformasiFungsi: Material = {
   slug: "transformasi-fungsi",
@@ -12,6 +12,7 @@ export const transformasiFungsi: Material = {
   description: "Pelajari translasi, refleksi, rotasi, dan dilatasi kelas 12 SMK dengan rumus, contoh soal lengkap, serta grafik interaktif.",
   hook: "Saat logo digeser, dicerminkan, diputar, atau diperbesar, apa yang berubah pada koordinatnya? Aturan transformasi membantu kita memprediksi posisi setiap titik.",
   image: { src: image, width: 389, height: 310 },
+  publication: defaultPublication,
   sections: [
     {
       id: "translasi",

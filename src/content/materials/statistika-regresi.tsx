@@ -4,7 +4,7 @@ import scatter from "../../assets/images/materials/regression-scatter.png";
 import { Formula, FormulaNotes, LessonFigure, LessonSource, WorkedExample } from "../../components/materials/LessonElements";
 import RegressionDemo from "../../components/materials/RegressionDemo";
 import { learningScores } from "./regression-data";
-import type { Material } from "./types";
+import { defaultPublication, type Material } from "./types";
 
 export const statistikaRegresi: Material = {
   slug: "statistika-regresi",
@@ -13,12 +13,7 @@ export const statistikaRegresi: Material = {
   description: "Pelajari regresi linear kelas 12 SMK melalui diagram pencar, perhitungan Pearson dan R², grafik prediksi interaktif, praktik Excel, dan contoh machine learning.",
   hook: "Jika lima siswa belajar dengan durasi berbeda, bisakah kita memperkirakan nilai siswa keenam? Regresi membantu membuat perkiraan dari pola data dan menunjukkan batasnya.",
   image: { src: image, width: 600, height: 480 },
-  publication: {
-    date: "2024-11-23",
-    label: "Nov 23, 2024",
-    author: "Muhammad Naufal Rafa Al As'ad",
-    authorUrl: "https://naufalrafa.my.id",
-  },
+  publication: defaultPublication,
   sections: [
     {
       id: "konsep-dasar-statistika-regresi",
@@ -126,7 +121,7 @@ export const statistikaRegresi: Material = {
           />
           <p>Korelasi <InlineMath math="r" /> berada di antara −1 dan 1 serta memerlukan kedua variabel bervariasi. Tanda menunjukkan arah, sedangkan nilai mutlak menunjukkan kekuatan pola linear. Sebagai pedoman latihan, gunakan batas 0,2, 0,4, 0,6, dan 0,8 secara berurutan untuk kategori sangat lemah hingga sangat kuat. Kategori ini bukan batas universal.</p>
           <p>Kesetaraan <InlineMath math="R^2=r^2" /> berlaku untuk regresi linear sederhana kuadrat terkecil dengan intersep pada data yang dipakai memasang model, dengan <InlineMath math="SS_{yy}>0" />. Nilai <InlineMath math="R^2" /> menyatakan proporsi variasi pada data yang dijelaskan oleh model. Misalnya, <InlineMath math="r=0{,}82" /> menghasilkan 67,24% variasi yang dijelaskan. Angka itu tidak mengukur sebab-akibat atau ketepatan prediksi pada data baru.</p>
-          <WorkedExample title="Contoh soal: jam belajar dan nilai ujian" question="Tentukan garis regresi, prediksi untuk 3,5 dan 6 jam, residu siswa yang belajar 3 jam, serta korelasi dan koefisien determinasi. Data berikut dibuat untuk ilustrasi.">
+          <WorkedExample title="Contoh 1: jam belajar dan nilai ujian" question="Tentukan garis regresi, prediksi untuk 3,5 dan 6 jam, residu siswa yang belajar 3 jam, serta korelasi dan koefisien determinasi. Data berikut dibuat untuk ilustrasi.">
             <div className="max-w-full overflow-x-auto">
               <table className="w-full min-w-64 text-right text-sm">
                 <caption className="mb-2 text-left">Perhitungan untuk lima pasangan data</caption>
@@ -239,7 +234,7 @@ export const statistikaRegresi: Material = {
       body: (
         <>
           <p>Dalam pembelajaran mesin terawasi, model belajar dari contoh yang sudah memiliki label, seperti jam belajar dan nilai aktual. Regresi linear merupakan salah satu metode untuk memprediksi angka. Kelima pasangan sebelumnya dipakai untuk menghitung koefisien model. Hasilnya kemudian dinilai dengan data uji yang tidak dipakai untuk menentukan koefisien.</p>
-          <WorkedExample title="Uji model pada dua siswa baru" question="Gunakan garis yang sama untuk memprediksi nilai dua siswa ilustratif. Siswa pertama belajar 2,5 jam dan mendapat 60 poin. Siswa kedua belajar 4,5 jam dan mendapat 65 poin.">
+          <WorkedExample title="Contoh 2: uji model pada dua siswa baru" question="Gunakan garis yang sama untuk memprediksi nilai dua siswa ilustratif. Siswa pertama belajar 2,5 jam dan mendapat 60 poin. Siswa kedua belajar 4,5 jam dan mendapat 65 poin.">
             <Formula
               math={String.raw`\begin{aligned}
                 \hat y_1&=46{,}5+4{,}5(2{,}5)=57{,}75\\

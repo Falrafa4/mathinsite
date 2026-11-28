@@ -39,11 +39,11 @@ export default function Features() {
         <Reveal>
           <Asterisk className="w-4 h-4 mb-3 text-gray-800" />
           <h3 className="feature-title text-gray-900 mb-2">
-            Akses ke Modul dan Latihan Soal
+            Contoh Soal dan Simulasi Interaktif
           </h3>
           <p className="text-gray-600 text-sm leading-relaxed">
-            Dapatkan modul-modul penjelasan serta latihan-latihan soal yang
-            dapat diunduh secara gratis pula.
+            Pelajari rumus, contoh soal beserta pembahasannya, dan coba langsung
+            simulasi grafik interaktif di setiap materi.
           </p>
         </Reveal>
       </div>
