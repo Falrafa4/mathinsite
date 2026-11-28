@@ -4,7 +4,7 @@ export default function Footer() {
   return (
     <footer
       id="tentang"
-      className="px-6 md:px-16 lg:px-48 py-16 space-y-12 text-sm border-t border-gray-200 bg-[#f9f9f9]"
+      className="relative z-30 px-6 md:px-16 lg:px-48 py-16 space-y-12 text-sm border-t border-gray-200 bg-[#f9f9f9]"
     >
       <div className="mx-auto flex max-w-5xl flex-col justify-between gap-8 sm:flex-row">
         <div>

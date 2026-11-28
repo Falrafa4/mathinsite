@@ -5,7 +5,7 @@ import AnimatedHeading from "../ui/AnimatedHeading";
 
 export default function Roadmap() {
   return (
-    <section id="materi" className="space-y-16">
+    <section id="materi" className="scroll-mt-16 space-y-16">
       <div className="text-center max-w-2xl mx-auto">
         <Asterisk className="w-6 h-6 mx-auto mb-1 text-gray-800" />
         <AnimatedHeading

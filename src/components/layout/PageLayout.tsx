@@ -15,7 +15,7 @@ export default function PageLayout({
       {withHero && (
         <Hero />
       )}
-      <main className="grow">{children}</main>
+      <main className="relative z-30 grow bg-[#f9f9f9]">{children}</main>
       <Footer />
     </div>
   );
