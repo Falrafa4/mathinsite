@@ -2,7 +2,7 @@ import { matchPath } from "react-router";
 import heroImage from "../assets/images/hero.png";
 import { materials, materialPath } from "../content/materials";
 
-export const siteOrigin = "https://mathinsite.naufalrafa.my.id";
+export const siteOrigin = "https://mathree.naufalrafa.my.id";
 const homeTitle = "Mathree | Matematika Kelas 12 SMK Semester Ganjil";
 const homeDescription = "Mathree adalah situs belajar matematika kelas 12 SMK semester ganjil. Jelajahi Statistika Regresi, Transformasi Fungsi, serta Kaidah Pencacahan dan Peluang.";
 const aboutTitle = "Tentang Mathree | Matematika Kelas 12 SMK";
