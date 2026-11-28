@@ -101,7 +101,7 @@ export default function Navbar() {
                 ))}
               </ul>
             </div>
-            <Anchor href="#tentang">Tentang</Anchor>
+            <Anchor href="/tentang">Tentang</Anchor>
           </div>
         </div>
       </div>

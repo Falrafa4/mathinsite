@@ -2,8 +2,10 @@
   "$schema": "https://vercel.sh",
   "routes": [
     { "src": "^/index\\.html$", "headers": { "Location": "/" }, "status": 308 },
+    { "src": "^/tentang\\.html$", "headers": { "Location": "/tentang" }, "status": 308 },
     { "src": "^/materi/([a-z0-9-]+)\\.html$", "headers": { "Location": "/materi/$1" }, "status": 308 },
     { "src": "^/$", "dest": "/index.html" },
+    { "src": "^/tentang/?$", "dest": "/tentang.html" },
     { "src": "^/materi/statistika-regresi/?$", "dest": "/materi/statistika-regresi.html" },
     { "src": "^/materi/transformasi-fungsi/?$", "dest": "/materi/transformasi-fungsi.html" },
     { "src": "^/materi/kaidah-pencacahan-dan-peluang-kejadian-majemuk/?$", "dest": "/materi/kaidah-pencacahan-dan-peluang-kejadian-majemuk.html" },

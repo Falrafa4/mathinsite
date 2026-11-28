@@ -5,21 +5,23 @@ import { materials, materialPath } from "../content/materials";
 export const siteOrigin = "https://mathinsite.naufalrafa.my.id";
 const homeTitle = "Mathree | Matematika Kelas 12 SMK Semester Ganjil";
 const homeDescription = "Mathree adalah situs belajar matematika kelas 12 SMK semester ganjil. Jelajahi Statistika Regresi, Transformasi Fungsi, serta Kaidah Pencacahan dan Peluang.";
+const aboutTitle = "Tentang Mathree | Matematika Kelas 12 SMK";
+const aboutDescription = "Kenali asal-usul nama Mathree dan latar belakang pembuatannya sebagai tugas pengganti Matematika kelas XII SIJA di SMK Telkom Sidoarjo.";
 
-export const pagePaths = ["/", ...materials.map(({ slug }) => materialPath(slug))];
+export const pagePaths = ["/", "/tentang", ...materials.map(({ slug }) => materialPath(slug))];
 
 export function getPageSeo(pathname: string) {
   const isHome = pathname === "/";
+  const isAbout = Boolean(matchPath("/tentang", pathname));
   const slug = matchPath("/materi/:slug", pathname)?.params.slug;
   const material = materials.find((entry) => entry.slug === slug);
-  const canonical = isHome || material
-    ? new URL(material ? materialPath(material.slug) : "/", siteOrigin).href
-    : null;
-  const indexable = isHome || material?.status === "published";
-  const title = isHome ? homeTitle : material
+  const canonicalPath = isHome ? "/" : isAbout ? "/tentang" : material ? materialPath(material.slug) : null;
+  const canonical = canonicalPath ? new URL(canonicalPath, siteOrigin).href : null;
+  const indexable = isHome || isAbout || material?.status === "published";
+  const title = isHome ? homeTitle : isAbout ? aboutTitle : material
     ? `${material.title} | Mathree`
     : "404 – Halaman tidak ditemukan | Mathree";
-  const description = isHome ? homeDescription : material?.description;
+  const description = isHome ? homeDescription : isAbout ? aboutDescription : material?.description;
   const tags: { name: "meta" | "link" | "script"; attrs: Record<string, string>; content?: string }[] = [];
 
   if (!indexable) tags.push({ name: "meta", attrs: { name: "robots", content: "noindex" } });

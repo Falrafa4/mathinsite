@@ -16,7 +16,7 @@ const expectedRoutes = pagePaths.map((path) => ({
   dest: path === "/" ? "/index.html" : `${path}.html`,
 }));
 
-const actualRoutes = vercel.routes.filter(({ dest }) => dest?.startsWith("/materi/") || dest === "/index.html");
+const actualRoutes = vercel.routes.filter(({ dest }) => dest?.endsWith(".html") && dest !== "/404.html");
 if (expectedRoutes.length !== actualRoutes.length || expectedRoutes.some(({ src, dest }) =>
   !actualRoutes.some((route) => route.src === src && route.dest === dest))) {
   throw new Error("Daftar rute SEO dan vercel.json tidak cocok.");

@@ -19,7 +19,7 @@ curl -fsS "$site/materi/statistika-regresi" | grep -E 'rel="canonical"|name="rob
 ```
 
 - Beranda dan artikel yang valid mengembalikan `200`. URL yang tidak ada mengembalikan `404`.
-- `robots.txt` berisi teks biasa, mengizinkan perayapan, dan mencantumkan URL sitemap. `sitemap.xml` berisi XML. Pada peluncuran awal, sitemap hanya memuat beranda karena ketiga artikel masih draf.
+- `robots.txt` berisi teks biasa, mengizinkan perayapan, dan mencantumkan URL sitemap. `sitemap.xml` berisi XML. Sitemap memuat beranda, halaman Tentang, dan artikel berstatus `published`.
 - Canonical beranda mengarah ke domain utama. Canonical artikel mengarah ke URL artikel itu sendiri. Artikel draf mempunyai `noindex`, sedangkan beranda tidak.
 - Periksa alias dengan `curl -sSI https://mathinsite.vercel.app/materi/statistika-regresi`. Jika alias memang akan selalu mengarah ke domain utama, buka **Project → Settings → Domains** di Vercel, edit redirect alias, dan pilih **308 Permanent Redirect**. Cek lagi bahwa tujuan redirect mempertahankan path artikel. [Pengaturan redirect Vercel](https://vercel.com/docs/redirects)
 
