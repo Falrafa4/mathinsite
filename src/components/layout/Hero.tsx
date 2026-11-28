@@ -8,7 +8,7 @@ export default function Hero() {
       <div className="sticky top-40 py-40 z-10 mx-auto max-w-3xl text-center">
         <AnimatedHeading
           as="h1"
-          lines={["Belajar Matematika Tanpa Mati-matian. Di MathinSite aja!"]}
+          lines={["Belajar Matematika Tanpa Mati-matian. Di Mathree aja!"]}
           trigger="mount"
           className="max-w-xl mx-auto text-3xl md:text-4xl lg:text-5xl leading-tight"
         />

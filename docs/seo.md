@@ -1,6 +1,6 @@
-# SEO MathinSite
+# SEO Mathree
 
-Alamat utama adalah [`https://mathinsite.naufalrafa.my.id/`](https://mathinsite.naufalrafa.my.id/). Beranda menargetkan pencarian merek **MathinSite** dan topik **matematika kelas 12 SMK semester ganjil**. Artikel menargetkan nama materinya setelah diterbitkan. Sitemap dan permintaan pengindeksan membantu penemuan halaman. Waktu pengindeksan dan peringkat ditentukan mesin pencari. [Panduan SEO Google](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)
+Alamat utama adalah [`https://mathinsite.naufalrafa.my.id/`](https://mathinsite.naufalrafa.my.id/). Beranda menargetkan pencarian merek **Mathree** dan topik **matematika kelas 12 SMK semester ganjil**. Artikel menargetkan nama materinya setelah diterbitkan. Sitemap dan permintaan pengindeksan membantu penemuan halaman. Waktu pengindeksan dan peringkat ditentukan mesin pencari. [Panduan SEO Google](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)
 
 ## 1. Periksa hasil deploy
 
@@ -30,7 +30,7 @@ curl -fsS "$site/materi/statistika-regresi" | grep -E 'rel="canonical"|name="rob
 3. Deploy ulang. Buka URL file verifikasi yang ditunjukkan Google dan pastikan statusnya `200` serta isinya adalah token verifikasi.
 4. Klik **Verify** di Search Console. Simpan file verifikasi di situs selama metode ini digunakan.
 
-Jika memakai properti **Domain**, pilih domain yang DNS-nya bisa Anda kelola, tambahkan record TXT persis seperti yang diberikan Google, lalu jalankan verifikasi setelah record tersedia. Jika properti induk sudah terverifikasi, gunakan properti tersebut atau tambahkan properti URL-prefix untuk memantau MathinSite secara terpisah. [Panduan verifikasi Google](https://support.google.com/webmasters/answer/9008080)
+Jika memakai properti **Domain**, pilih domain yang DNS-nya bisa Anda kelola, tambahkan record TXT persis seperti yang diberikan Google, lalu jalankan verifikasi setelah record tersedia. Jika properti induk sudah terverifikasi, gunakan properti tersebut atau tambahkan properti URL-prefix untuk memantau Mathree secara terpisah. [Panduan verifikasi Google](https://support.google.com/webmasters/answer/9008080)
 
 ## 3. Kirim sitemap dan periksa beranda
 
@@ -43,7 +43,7 @@ Jika memakai properti **Domain**, pilih domain yang DNS-nya bisa Anda kelola, ta
 1. Isi `sections[].body` di file materi yang sesuai dalam [`src/content/materials/`](../src/content/materials/). Tinjau judul, deskripsi, dan isi, lalu ubah `status` dari `draft` ke `published`. Sesuaikan deskripsinya agar menggambarkan artikel yang sudah lengkap.
 2. Build dan deploy. Pastikan respons HTML artikel bebas `noindex` dan canonical-nya sudah tercantum di sitemap. Periksa URL artikel di Search Console, lalu minta pengindeksan bila diperlukan.
 3. Gunakan **Page indexing** untuk memeriksa beranda dan artikel yang terbit. Penyisihan artikel draf karena `noindex` sesuai dengan pengaturan situs.
-4. Di **Performance → Search results**, pilih jenis pencarian **Web** dan lihat tab **Queries**. Mulai dari kueri `mathinsite`, `matematika kelas 12 smk`, `web mtk kelas 12 smk`, dan nama materi. Bandingkan impresi, klik, CTR, dan posisi rata-rata untuk rentang yang sebanding. Gunakan filter **Page** untuk membedakan hasil beranda dari artikel. [Pemantauan Search Console](https://support.google.com/webmasters/answer/6258314)
+4. Di **Performance → Search results**, pilih jenis pencarian **Web** dan lihat tab **Queries**. Mulai dari kueri `mathree`, `matematika kelas 12 smk`, `web mtk kelas 12 smk`, dan nama materi. Bandingkan impresi, klik, CTR, dan posisi rata-rata untuk rentang yang sebanding. Gunakan filter **Page** untuk membedakan hasil beranda dari artikel. [Pemantauan Search Console](https://support.google.com/webmasters/answer/6258314)
 
 | Gejala | Pemeriksaan |
 | --- | --- |
@@ -54,4 +54,4 @@ Jika memakai properti **Domain**, pilih domain yang DNS-nya bisa Anda kelola, ta
 
 ## 5. Bing Webmaster Tools
 
-Setelah properti Google terverifikasi, buka [Bing Webmaster Tools](https://www.bing.com/webmasters/). Pilih **Import from Google Search Console**, pilih properti MathinSite, lalu periksa apakah sitemap ikut terimpor. Gunakan laporan URL Bing untuk memeriksa beranda dan artikel yang sudah terbit. [Panduan verifikasi dan impor Bing](https://www2.bing.com/webmasters/help/add-and-verify-site-12184f8b)
+Setelah properti Google terverifikasi, buka [Bing Webmaster Tools](https://www.bing.com/webmasters/). Pilih **Import from Google Search Console**, pilih properti Mathree, lalu periksa apakah sitemap ikut terimpor. Gunakan laporan URL Bing untuk memeriksa beranda dan artikel yang sudah terbit. [Panduan verifikasi dan impor Bing](https://www2.bing.com/webmasters/help/add-and-verify-site-12184f8b)

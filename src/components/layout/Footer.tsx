@@ -8,7 +8,7 @@ export default function Footer() {
     >
       <div className="mx-auto flex max-w-5xl flex-col justify-between gap-8 sm:flex-row">
         <div>
-          <h3 className="mb-2">MathinSite</h3>
+          <h3 className="mb-2">Mathree</h3>
           <p className="text-gray-500 text-xs leading-relaxed max-w-xs">
             Situs pembelajaran matematika SMK kelas XII semester ganjil
           </p>
@@ -42,7 +42,7 @@ export default function Footer() {
       </div>
       <div className="pt-8 text-xs text-gray-500 max-w-5xl mx-auto">
         <span>
-          &copy; {new Date().getFullYear()} MathinSite. All rights reserved.
+          &copy; {new Date().getFullYear()} Mathree. All rights reserved.
         </span>
       </div>
     </footer>

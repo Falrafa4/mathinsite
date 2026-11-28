@@ -49,7 +49,7 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-16">
           <div className="shrink-0">
             <h4 className="font-serif">
-              {pathname === "/" ? <a href="#">MathinSite</a> : <Link to="/">MathinSite</Link>}
+              {pathname === "/" ? <a href="#">Mathree</a> : <Link to="/">Mathree</Link>}
             </h4>
           </div>
           <div className="relative flex items-center gap-4">

@@ -3,8 +3,8 @@ import heroImage from "../assets/images/hero.png";
 import { materials, materialPath } from "../content/materials";
 
 export const siteOrigin = "https://mathinsite.naufalrafa.my.id";
-const homeTitle = "MathinSite | Matematika Kelas 12 SMK Semester Ganjil";
-const homeDescription = "MathinSite adalah situs belajar matematika kelas 12 SMK semester ganjil. Jelajahi Statistika Regresi, Transformasi Fungsi, serta Kaidah Pencacahan dan Peluang.";
+const homeTitle = "Mathree | Matematika Kelas 12 SMK Semester Ganjil";
+const homeDescription = "Mathree adalah situs belajar matematika kelas 12 SMK semester ganjil. Jelajahi Statistika Regresi, Transformasi Fungsi, serta Kaidah Pencacahan dan Peluang.";
 
 export const pagePaths = ["/", ...materials.map(({ slug }) => materialPath(slug))];
 
@@ -17,8 +17,8 @@ export function getPageSeo(pathname: string) {
     : null;
   const indexable = isHome || material?.status === "published";
   const title = isHome ? homeTitle : material
-    ? `${material.title} | MathinSite`
-    : "404 – Halaman tidak ditemukan | MathinSite";
+    ? `${material.title} | Mathree`
+    : "404 – Halaman tidak ditemukan | Mathree";
   const description = isHome ? homeDescription : material?.description;
   const tags: { name: "meta" | "link" | "script"; attrs: Record<string, string>; content?: string }[] = [];
 
@@ -27,7 +27,7 @@ export function getPageSeo(pathname: string) {
     tags.push(
       { name: "link", attrs: { rel: "canonical", href: canonical } },
       { name: "meta", attrs: { name: "description", content: description } },
-      { name: "meta", attrs: { property: "og:site_name", content: "MathinSite" } },
+      { name: "meta", attrs: { property: "og:site_name", content: "Mathree" } },
       { name: "meta", attrs: { property: "og:locale", content: "id_ID" } },
       { name: "meta", attrs: { property: "og:type", content: material ? "article" : "website" } },
       { name: "meta", attrs: { property: "og:title", content: title } },
@@ -40,7 +40,7 @@ export function getPageSeo(pathname: string) {
     tags.push({
       name: "script",
       attrs: { type: "application/ld+json" },
-      content: JSON.stringify({ "@context": "https://schema.org", "@type": "WebSite", name: "MathinSite", url: canonical }).replaceAll("<", "\\u003c"),
+      content: JSON.stringify({ "@context": "https://schema.org", "@type": "WebSite", name: "Mathree", url: canonical }).replaceAll("<", "\\u003c"),
     });
   }
 

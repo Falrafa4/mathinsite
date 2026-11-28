@@ -9,7 +9,7 @@ export default function Features() {
         <Asterisk className="w-5 h-5 mx-auto mb-3 text-gray-800" />
         <AnimatedHeading
           as="h2"
-          lines={["MathinSite: Situs Matematika", "Terpadu"]}
+          lines={["Mathree: Situs Matematika", "Terpadu"]}
           className="section-heading"
           description="Yang dikhususkan untuk siswa SMK kelas XII semester Ganjil"
         />
