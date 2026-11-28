@@ -2,6 +2,7 @@ import { useLayoutEffect } from "react";
 import PageLayout from "../components/layout/PageLayout";
 import Anchor from "../components/ui/Anchor";
 import AnimatedHeading from "../components/ui/AnimatedHeading";
+import { Link } from "react-router";
 
 export default function AboutPage() {
   useLayoutEffect(() => {
@@ -31,6 +32,19 @@ export default function AboutPage() {
               Matematika kelas XII SIJA di SMK Telkom Sidoarjo dalam rangka
               Kegiatan Pengganti Pembelajaran (KPP). Situs ini menyediakan ruang
               belajar matematika untuk siswa kelas XII SMK semester ganjil.
+            </p>
+          </div>
+
+          <div className="py-6 sm:py-8">
+            <h2>Profil Pengembang</h2>
+            <p className="mt-3 leading-relaxed text-gray-700">
+              Mathree dikembangkan oleh <strong>Muhammad Naufal Rafa Al As'ad</strong>, seorang
+              siswa SMK Telkom Sidoarjo yang memiliki minat dalam pengembangan
+              web dan pendidikan matematika. Untuk informasi lebih lanjut, kunjungi{" "}
+              <Link className="underline" to="https://naufalrafa.my.id" target="_blank">
+                profil pembuat
+              </Link>
+              .
             </p>
           </div>
         </div>
